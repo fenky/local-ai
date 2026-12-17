@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.tmp/
+
+# 前端
+frontend/node_modules/
+
+# 密鑰與本地設定（不進版控）
+.env
+data/keys.json
+
+# 前端建置產物（由 build 產生）
+frontend/dist/
+
+# 系統檔
+Thumbs.db
+desktop.ini

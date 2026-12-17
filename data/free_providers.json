@@ -1,0 +1,165 @@
+{
+  "providers": [
+    {
+      "id": "groq",
+      "name": "Groq",
+      "base_url": "https://api.groq.com/openai/v1",
+      "api_format": "openai",
+      "key_env": "GROQ_API_KEY",
+      "signup": "email",
+      "notes": "30 RPM；速度極快",
+      "models": [
+        { "id": "openai/gpt-oss-120b", "name": "GPT-OSS 120B", "type": "chat" },
+        { "id": "qwen/qwen3-32b", "name": "Qwen3 32B", "type": "chat" }
+      ]
+    },
+    {
+      "id": "google-ai-studio",
+      "name": "Google AI Studio",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "api_format": "openai",
+      "key_env": "GOOGLE_API_KEY",
+      "signup": "email",
+      "notes": "Gemini 系列免費層",
+      "models": [
+        { "id": "gemini-3.5-flash-lite", "name": "Gemini 3.5 Flash-Lite", "type": "chat", "vision": true },
+        { "id": "gemini-3.8-flash", "name": "Gemini 3.8 Flash", "type": "chat", "vision": true },
+        { "id": "gemma-4-31b-it", "name": "Gemma 4 31B IT", "type": "chat" }
+      ]
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_format": "openai",
+      "key_env": "OPENROUTER_API_KEY",
+      "signup": "email",
+      "notes": "20 req/分；50 req/天（免費模型）",
+      "models": [
+        { "id": "google/gemma-3-27b-it:free", "name": "Gemma 3 27B (free)", "type": "chat", "vision": true },
+        { "id": "meta-llama/llama-3.3-70b-instruct:free", "name": "Llama 3.3 70B (free)", "type": "chat" },
+        { "id": "deepseek/deepseek-chat:free", "name": "DeepSeek Chat (free)", "type": "chat" }
+      ]
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "name": "Cloudflare Workers AI",
+      "base_url": "https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/v1",
+      "api_format": "openai",
+      "key_env": "CLOUDFLARE_API_KEY",
+      "signup": "email",
+      "notes": "10,000 neurons/天；base_url 需取代 {ACCOUNT_ID}",
+      "models": [
+        { "id": "@cf/openai/gpt-oss-120b", "name": "GPT-OSS 120B", "type": "chat" },
+        { "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "name": "Llama 3.3 70B", "type": "chat" }
+      ]
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "base_url": "https://api.cohere.com/compatibility/v1",
+      "api_format": "openai",
+      "key_env": "COHERE_API_KEY",
+      "signup": "email",
+      "notes": "20 req/分；試用 key 1,000 calls/月",
+      "models": [
+        { "id": "command-a-03-2025", "name": "Command A", "type": "chat" },
+        { "id": "command-r7b-12-2024", "name": "Command R7B", "type": "chat" }
+      ]
+    },
+    {
+      "id": "z-ai",
+      "name": "Z.AI (GLM)",
+      "base_url": "https://api.z.ai/api/paas/v4",
+      "api_format": "openai",
+      "key_env": "ZAI_API_KEY",
+      "signup": "email",
+      "notes": "Flash 模型約 1 req/秒；亦相容 Anthropic API",
+      "models": [
+        { "id": "glm-4.5-flash", "name": "GLM-4.5-Flash", "type": "chat" },
+        { "id": "glm-4.5-air", "name": "GLM-4.5-Air", "type": "chat" }
+      ]
+    },
+    {
+      "id": "nvidia-nim",
+      "name": "NVIDIA NIM",
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "api_format": "openai",
+      "key_env": "NVIDIA_API_KEY",
+      "signup": "phone",
+      "notes": "大型開放模型；約 40 RPM",
+      "models": [
+        { "id": "nvidia/nemotron-3.5-lightning-30b-a3b", "name": "Nemotron 3.5 Lightning 30B", "type": "chat" },
+        { "id": "qwen/qwen4-35b-a3b", "name": "Qwen4 35B", "type": "chat" },
+        { "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", "name": "Nemotron 3 Nano Omni 30B Reasoning", "type": "reasoning" }
+      ]
+    },
+    {
+      "id": "ovh-ai-endpoints",
+      "name": "OVH AI Endpoints",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "api_format": "openai",
+      "key_env": "OVH_API_KEY",
+      "signup": "email",
+      "notes": "EU 託管；匿名 2 RPM/模型",
+      "models": [
+        { "id": "gpt-oss-120b", "name": "GPT-OSS 120B", "type": "chat" },
+        { "id": "Meta-Llama-3_3-70B-Instruct", "name": "Llama 3.3 70B", "type": "chat" },
+        { "id": "Qwen3.8-27B", "name": "Qwen3.8 27B", "type": "chat" }
+      ]
+    },
+    {
+      "id": "siliconflow",
+      "name": "SiliconFlow",
+      "base_url": "https://api.siliconflow.cn/v1",
+      "api_format": "openai",
+      "key_env": "SILICONFLOW_API_KEY",
+      "signup": "phone",
+      "notes": "免費模型固定限額",
+      "models": [
+        { "id": "Qwen/Qwen3-8B", "name": "Qwen3 8B", "type": "chat" },
+        { "id": "BAAI/bge-m3", "name": "BGE-M3", "type": "embedding" }
+      ]
+    },
+    {
+      "id": "kilo-ai-gateway",
+      "name": "Kilo AI Gateway",
+      "base_url": "https://ai-gateway.kilo.ai/api/v1",
+      "api_format": "openai",
+      "key_env": "KILO_API_KEY",
+      "signup": "email",
+      "notes": "可匿名使用；200 req/小時/IP（免費模型）",
+      "models": [
+        { "id": "nvidia/nemotron-3.5-lightning:free", "name": "Nemotron 3.5 Lightning", "type": "chat" },
+        { "id": "nvidia/nemotron-3-ultra-550b-a55b:free", "name": "Nemotron 3 Ultra 550B", "type": "chat" },
+        { "id": "kilo-auto/free", "name": "Kilo Auto (Free)", "type": "chat" }
+      ]
+    },
+    {
+      "id": "blockrun",
+      "name": "BlockRun",
+      "base_url": "https://blockrun.ai/api/v1",
+      "api_format": "openai",
+      "key_env": "",
+      "signup": "none",
+      "notes": "免帳號免 key 直接使用；壅塞時由其他免費模型代答",
+      "models": [
+        { "id": "nvidia/nemotron-3-super-120b", "name": "Nemotron 3.5 Super 120B", "type": "chat", "vision": true },
+        { "id": "nvidia/nemotron-3-ultra-550b", "name": "Nemotron 3 Ultra 550B", "type": "chat" },
+        { "id": "nvidia/nemotron-3.5-lightning", "name": "Nemotron 3.5 Lightning", "type": "chat" }
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral (La Plateforme)",
+      "base_url": "https://api.mistral.ai/v1",
+      "api_format": "openai",
+      "key_env": "MISTRAL_API_KEY",
+      "signup": "email",
+      "notes": "免費層每分鐘限額",
+      "models": [
+        { "id": "mistral-small-latest", "name": "Mistral Small", "type": "chat" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "failover_order": [
+    "blockrun",
+    "google-ai-studio",
+    "nvidia-nim",
+    "groq",
+    "openrouter",
+    "cloudflare-workers-ai",
+    "cohere",
+    "z-ai",
+    "ovh-ai-endpoints",
+    "siliconflow",
+    "kilo-ai-gateway",
+    "mistral"
+  ],
+  "server_port": 8700
+}
